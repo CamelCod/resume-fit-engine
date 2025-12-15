@@ -1,0 +1,26 @@
+Job Title: Senior AI Engineer
+Company: FutureTech AI
+Location: Remote
+
+About Us:
+FutureTech AI is pioneering the next generation of generative AI agents. We are looking for a Senior AI Engineer to join our core team.
+
+Responsibilities:
+- Design and implement scalable AI agents using Python and LangChain.
+- Optimize LLM prompts and context management for high-quality outputs.
+- Build robust APIs using FastAPI or Node.js.
+- Collaborate with frontend teams to integrate AI features into React applications.
+- Mentor junior developers and drive engineering best practices.
+
+Requirements:
+- 5+ years of experience in software engineering.
+- Strong proficiency in Python and TypeScript.
+- Experience with LLM orchestration frameworks like LangChain or LlamaIndex.
+- Solid understanding of cloud infrastructure (AWS/GCP, Docker, Kubernetes).
+- Familiarity with vector databases (Pinecone, Milvus, or pgvector).
+- Excellent problem-solving skills and ability to work in a fast-paced environment.
+
+Nice to Have:
+- Experience with open-source LLMs (Llama 3, Mistral).
+- Contributions to open-source AI projects.
+- Experience with Next.js.
